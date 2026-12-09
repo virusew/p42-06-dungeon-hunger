@@ -53,7 +53,6 @@ public static class Levels
             Catalog.Sword(),
             Catalog.BigPotion(),
             Catalog.Shield(),
-            Catalog.Bread(),
         };
     }
 }

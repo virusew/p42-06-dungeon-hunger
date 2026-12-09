@@ -24,11 +24,6 @@ public static class Catalog
         return new Item("Щит", Item.Armor, 2, 10);
     }
 
-    public static Item Bread()
-    {
-        return new Item("Хлеб", Item.Food, 20, 3);
-    }
-
     public static Item Key()
     {
         return new Item("Ключ", Item.Key, 0, 0);

@@ -38,15 +38,13 @@ public static class Renderer
         return game.Map.TileAt(x, y);
     }
 
-    // Символ предмета на полу: зелье — '!', ключ — 'k', еда — '%', оружие и броня — '/'.
+    // Символ предмета на полу: зелье — '!', ключ — 'k', оружие и броня — '/'.
     static char LootSymbol(Item item)
     {
         if (item.Kind == Item.Potion)
             return '!';
         if (item.Kind == Item.Key)
             return 'k';
-        if (item.Kind == Item.Food)
-            return '%';
         return '/';
     }
 
@@ -59,8 +57,7 @@ public static class Renderer
                " | Броня " + player.Armor +
                " | Золото " + player.Gold +
                " | Ход " + game.Turn +
-               " | Убито " + player.Kills +
-               " | Сытость " + player.Hunger;
+               " | Убито " + player.Kills;
     }
 
     // Живые монстры по порядку (команда monsters): имя, клетка и здоровье каждого.

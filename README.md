@@ -7,8 +7,8 @@
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Студент 1 |Искаков Артём |virusew |
+| Студент 2 |Шакиров Мухаммедали | |
 
 ## Условие
 
@@ -164,9 +164,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что удалили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Команда eat | | |
-| 2. Хлеб | | |
-| 3. Голод | | |
+| 1. Команда eat | Game.cs, Commands.cs, Actions.cs | case "eat" в Game.Execute, eat — поесть в Commands.Help, метод Actions.Eat |
+| 2. Хлеб | Item.cs, Catalog.cs, Levels.cs, Actions.cs, Renderer.cs | Константа Item.Food, метод Catalog.Bread, Catalog.Bread() в Levels.CreateGoods, ветки item.Kind == Item.Food в Actions.UseItem и Renderer.LootSymbol |
+| 3. Голод | Player.cs, Game.cs, Renderer.cs | Константа Player.MaxHunger, свойство Player.Hunger, методы Player.GetHungry и Player.Feed, вызов Player.GetHungry() в Game.Execute, вывод сытости в Renderer.Status |
 
 ## Как выполнить
 

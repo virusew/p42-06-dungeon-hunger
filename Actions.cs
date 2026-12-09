@@ -1,4 +1,4 @@
-// Действия игрока: шаг, использование предмета, отдых, еда, покупка, продажа.
+[09.12.2026 9:12] 2G 4MO: // Действия игрока: шаг, использование предмета, отдых, покупка, продажа.
 // Каждый метод возвращает сообщение, которое увидит игрок.
 
 public static class Actions
@@ -110,30 +110,11 @@ public static class Actions
     }
 
     public const int RestHealth = 2;            // сколько HP восстанавливает отдых
-
-    // Отдых: игрок восстанавливает RestHealth HP, но не выше максимума.
+[09.12.2026 9:12] 2G 4MO: // Отдых: игрок восстанавливает RestHealth HP, но не выше максимума.
     public static string Rest(Game game)
     {
         game.Player.Heal(RestHealth);
         return "Вы отдохнули. Здоровье: " + game.Player.Health + ".";
-    }
-
-    // Еда: игрок съедает первую еду из сумки, сытость растёт.
-    public static string Eat(Game game)
-    {
-        Player player = game.Player;
-        for (int i = 0; i < player.Bag.Count; i++)
-        {
-            Item item = player.Bag.Get(i);
-            if (item.Kind == Item.Food)
-            {
-                player.Bag.RemoveAt(i);
-                player.Feed(item.Power);
-                return "Вы съели: " + item.Name + ". Сытость: " + player.Hunger + ".";
-            }
-        }
-
-        return "В сумке нет еды.";
     }
 
     // Покупка товара номер number. Покупать можно, только стоя на клетке торговца.

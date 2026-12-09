@@ -1,4 +1,4 @@
-// Игра целиком: карта, игрок, монстры, предметы на полу, торговец.
+[09.12.2026 9:09] 2G 4MO: // Игра целиком: карта, игрок, монстры, предметы на полу, торговец.
 // Главный метод — Execute: выполняет одну команду игрока.
 
 public class Game
@@ -26,7 +26,7 @@ public class Game
     }
 
     // Выполняет одну команду игрока и возвращает сообщение для него.
-    // Команды w, a, s, d, use, buy, sell, rest и eat тратят ход: после них ходят монстры.
+    // Команды w, a, s, d, use, buy, sell и rest тратят ход: после них ходят монстры.
     // Команды i, shop, monsters, help и неизвестные команды ход не тратят.
     public string Execute(string line)
     {
@@ -49,7 +49,6 @@ public class Game
             case "use": message = Actions.UseItem(this, number); break;
             case "buy": message = Actions.Buy(this, number); break;
             case "sell": message = Actions.Sell(this, number); break;
-            case "eat": message = Actions.Eat(this); break;
 
             case "i": return Renderer.BagText(Player);
             case "shop": return Renderer.ShopText(Shop);
@@ -103,8 +102,7 @@ public class Game
 
         return message;
     }
-
-    // Монстр стоит вплотную к игроку: на соседней клетке сверху, снизу, слева или справа (не по диагонали).
+[09.12.2026 9:09] 2G 4MO: // Монстр стоит вплотную к игроку: на соседней клетке сверху, снизу, слева или справа (не по диагонали).
     private bool IsNextToPlayer(Monster monster)
     {
         int dx = Math.Abs(monster.X - Player.X);
